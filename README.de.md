@@ -5,6 +5,8 @@
 Mehrsprachige Inhalte für [MoonShine](https://getmoonshine.app) v5 (Laravel 13) auf Basis von
 [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable).
 
+![moonshine-translatable: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-translatable/main/docs/images/translatable.png)
+
 ## Funktionen
 
 - Feld `Translatable`: je aktiver Sprache eine Eingabe, bei mehreren Sprachen als Tabs, bei nur einer Sprache ohne Tabs.
