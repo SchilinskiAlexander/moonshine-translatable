@@ -17,6 +17,12 @@
             "email": "contact@schilinskialexander.com"
         }
     ],
+    "funding": [
+        {
+            "type": "github",
+            "url": "https://github.com/sponsors/SchilinskiAlexander"
+        }
+    ],
     "support": {
         "issues": "https://github.com/SchilinskiAlexander/moonshine-translatable/issues",
         "source": "https://github.com/SchilinskiAlexander/moonshine-translatable"

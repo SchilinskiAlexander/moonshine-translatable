@@ -156,6 +156,10 @@ composer analyse   # Larastan
 
 Все пакеты предназначены для MoonShine 5: [обзор на Packagist](https://packagist.org/users/SchilinskiAlexander/packages/).
 
+## Поддержать проект
+
+Если этот пакет экономит вам время, вы можете сказать спасибо через [GitHub Sponsors](https://github.com/sponsors/SchilinskiAlexander). Я коплю на парусный катамаран. ⛵
+
 ## Лицензия
 
 MIT, см. [LICENSE](LICENSE).
